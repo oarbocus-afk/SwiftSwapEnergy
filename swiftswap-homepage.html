@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SwiftSwap Energy</title>
+  <style>
+    :root{--blue:#2b8bd6;--blue2:#5fb3ff;--dark:#1e2430;--light:#f5f7fb;--green:#24a148;--accent:#ffb703;--bg1:#0f172a;--bg2:#1d4ed8;}
+    *{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#1f2937;background:#fff;line-height:1.5}
+    header{position:sticky;top:0;z-index:10;background:linear-gradient(90deg,var(--bg1),#2563eb 45%, var(--bg2));border-bottom:1px solid rgba(255,255,255,.15);box-shadow:0 8px 24px rgba(15,23,42,.15)}
+    .nav{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:14px 20px;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+    .brand img{height:76px;width:auto;display:block;background:#fff;padding:6px 10px;border-radius:14px;box-shadow:0 10px 20px rgba(0,0,0,.18)}
+    .tabs{display:flex;gap:18px;flex-wrap:wrap;justify-content:flex-end}
+    .tabs a{color:#fff;text-decoration:none;font-weight:700;padding:8px 10px;border-radius:999px;transition:.2s}
+    .tabs a:hover{background:rgba(255,255,255,.14);color:#fff}
+    .hero{position:relative;min-height:78vh;display:flex;align-items:center;color:#fff;background:
+      linear-gradient(90deg, rgba(11,18,32,.78), rgba(29,78,216,.24)),
+      url('Example-of-location.jpg') center/cover no-repeat}
+    .hero-inner{max-width:1200px;margin:0 auto;padding:80px 20px 70px;width:100%}
+    .hero h1{font-size:clamp(2.6rem,6vw,5rem);line-height:1.02;margin:0 0 16px;font-weight:900;max-width:11ch}
+    .hero p{font-size:1.15rem;max-width:620px;margin:0 0 28px;color:#e5eefb}
+    .cta{display:inline-block;background:linear-gradient(135deg,var(--accent),#ff6b6b);color:#111827;text-decoration:none;font-weight:900;padding:16px 24px;border-radius:12px;box-shadow:0 10px 24px rgba(255,183,3,.28)}
+    .section{max-width:1200px;margin:0 auto;padding:72px 20px}
+    .section h2{font-size:2rem;margin:0 0 18px;color:var(--dark)}
+    .benefits{background:linear-gradient(180deg,#f8fbff, #eef6ff)}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+    .card{background:#fff;border:1px solid #dbeafe;border-radius:18px;padding:22px;box-shadow:0 10px 24px rgba(15,23,42,.06);position:relative;overflow:hidden}
+    .card h3{margin:0 0 8px;color:var(--bg2)}
+    .grid2{display:grid;grid-template-columns:1fr;gap:24px;align-items:start}
+    .locationbox{background:#fff;border:1px solid #e5e7eb;border-radius:18px;overflow:hidden;box-shadow:0 10px 24px rgba(15,23,42,.05)}
+    .locationbox{padding:20px}
+    .locationbox ul{margin:10px 0 0;padding-left:18px}
+    .pill{display:inline-block;background:rgba(255,255,255,.16);color:#fff;font-weight:800;padding:7px 12px;border-radius:999px;font-size:.9rem;margin-bottom:10px;border:1px solid rgba(255,255,255,.2)}
+    footer{padding:28px 20px;text-align:center;color:#64748b;background:#fafafa;border-top:1px solid #e5e7eb}
+    @media (max-width: 900px){.tabs{justify-content:flex-start}.hero{min-height:68vh}}
+  .card::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:linear-gradient(90deg,var(--blue),var(--accent),var(--green))}</style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="brand" href="#home"><img src="SwiftSwap-Logo.jpg" alt="SwiftSwap Energy logo"></a>
+      <nav class="tabs" aria-label="Primary">
+        <a href="#how">How It Works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#locations">Locations</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <span class="pill">SwiftSwap Energy</span>
+        <h1>Charge Time, Solved</h1>
+        <p>Swap your EV battery in minutes, keep moving, and find the nearest station with confidence.</p>
+        <a class="cta" href="#locations">Find a Station</a>
+      </div>
+    </section>
+
+    <section class="section benefits" id="how">
+      <h2>Customer Benefits</h2>
+      <div class="cards">
+        <div class="card"><h3>Time Savings</h3><p>Replace long charging sessions with a fast battery swap that gets you back on the road quickly.</p></div>
+        <div class="card"><h3>Peace of Mind</h3><p>Enjoy dependable performance, reduced range anxiety, and a consistent battery experience.</p></div>
+        <div class="card"><h3>Membership Value</h3><p>Unlock priority access, swap discounts, and rewards designed for frequent drivers.</p></div>
+        <div class="card"><h3>Easy Navigation</h3><p>Use the site map and station list to locate the nearest SwiftSwap station in seconds.</p></div>
+      </div>
+    </section>
+
+    <section class="section" id="locations">
+      <div class="locationbox">
+        <h2>Example Locations</h2>
+        <ul>
+          <li>Downtown Rochester - Main Street business district</li>
+          <li>Henrietta - near Marketplace Drive</li>
+          <li>Victor - Eastview area travel corridor</li>
+          <li>Batavia - I-90 service plaza stop</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="pricing">
+      <h2>Pricing</h2>
+      <div class="cards">
+        <div class="card"><span class="pill">Starter</span><h3>Pay Per Swap</h3><p>Best for occasional drivers who want flexible access without a monthly plan.</p><p><strong>$19</strong> per swap</p></div>
+        <div class="card"><span class="pill">Popular</span><h3>Base Membership</h3><p>Ideal for regular commuters who want lower swap pricing and added convenience.</p><ul><li>Reduced swap pricing</li><li>Priority station access</li><li>Member-only promotions</li></ul><p><strong>$59</strong> per month</p></div>
+        <div class="card"><span class="pill">Premium</span><h3>Unlimited Access</h3><p>Built for heavy users who want the highest value and priority station access.</p><ul><li>Unlimited swaps</li><li>Fast-lane station check-in</li><li>Best value for daily drivers</li></ul><p><strong>$149</strong> per month</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>SwiftSwap Energy</footer>
+</body>
+</html>
